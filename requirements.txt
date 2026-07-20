@@ -1,0 +1,14 @@
+# Core (required)
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+pydantic>=2.0
+matplotlib>=3.7
+
+# LLM layer — OpenRouter uses an OpenAI-compatible API, so we use the openai SDK.
+# Only needed when running with the LLM (omit for --no-llm runs).
+openai>=1.30
+
+# Optional format support (install as needed):
+# pyarrow      # .parquet / .feather
+# openpyxl     # .xlsx

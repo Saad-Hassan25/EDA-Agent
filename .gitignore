@@ -1,0 +1,21 @@
+# Runtime outputs
+eda_output/
+eda_output*/
+*.report.md
+
+# Secrets
+.env
+
+# Generated sample data
+sample_data.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/

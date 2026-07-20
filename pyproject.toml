@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eda-agent"
+version = "0.2.0"
+description = "Agentic Automated Exploratory Data Analysis agent (OpenRouter-backed)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Five Rivers Technologies" }]
+keywords = ["eda", "data-science", "agent", "llm", "openrouter", "data-quality"]
+
+# Core dependencies. The LLM layer uses the openai SDK pointed at OpenRouter.
+# The pipeline still runs fully without a key via `--no-llm`.
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pydantic>=2.0",
+    "matplotlib>=3.7",
+    "openai>=1.30",
+]
+
+[project.optional-dependencies]
+parquet = ["pyarrow>=12"]     # .parquet / .feather support
+excel = ["openpyxl>=3.1"]     # .xlsx support
+dev = ["pytest>=7"]
+
+[project.scripts]
+eda-agent = "eda_agent.cli:main"
+
+[tool.setuptools]
+packages = ["eda_agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
