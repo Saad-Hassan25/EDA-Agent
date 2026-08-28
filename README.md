@@ -1,3 +1,17 @@
+<!-- Project cover -->
+<p align="center">
+  <img src="./project-cover.svg" alt="Automated EDA Agent cover" width="100%" />
+</p>
+
+> **Python / OpenRouter** — An agentic exploratory-data-analysis workflow with deterministic statistics and model-assisted interpretation.
+
+## Project snapshot
+
+- Profiles datasets, spots quality risks, explores suspicious columns, and produces a reproducible report.
+- Includes a root-level <a href="./project-cover.svg">project-cover.svg</a>, a scalable project cover graphic for this repository.
+
+---
+
 # Automated EDA Agent
 
 An **agentic** exploratory-data-analysis pipeline that does what a principal data
